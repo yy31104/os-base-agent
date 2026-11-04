@@ -42,7 +42,7 @@ python -m scripts.run_morning --config config.json
 python -m scripts.run_close --config config.json
 ```
 
-The default minute input is now `data/QQQ_minutes.csv`. Pass `--minute-csv` to the morning job or `--csv` to the updater to keep an existing local filename.
+The default minute input is `data/QQQ_minutes.csv`. Pass `--minute-csv` to the morning job or `--csv` to the updater to keep an existing local filename.
 
 To append recent data to an existing minute file:
 
