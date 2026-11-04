@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -26,3 +26,9 @@ config.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local validation and research exports
+.pytest_cache/
+.coverage
+*.csv
+*.xlsx

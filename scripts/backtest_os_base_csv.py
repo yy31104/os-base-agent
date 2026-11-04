@@ -17,7 +17,7 @@ def main():
     ap.add_argument("--q-early", type=float, default=0.30)
     ap.add_argument("--gap-buffer-bp", type=float, default=2.0)
     ap.add_argument("--early-buffer-bp", type=float, default=2.0)
-    ap.add_argument("--out", default="outputs/os_base_backtest_report_v2.xlsx")
+    ap.add_argument("--out", default="outputs/os_base_backtest_report.xlsx")
     args=ap.parse_args()
 
     fee_rate=args.cost_bps*1e-4

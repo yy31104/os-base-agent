@@ -32,7 +32,7 @@ from os_base_agent.runtime import (
 )
 from os_base_agent.strategy import risk_day, thresholds
 from os_base_agent.tz import nearest_bar
-from scripts import update_qqq_2year_final as minute_updater
+from scripts import update_qqq_history as minute_updater
 
 NY = ZoneInfo("America/New_York")
 MORNING_CUTOFF = "09:45"
@@ -273,7 +273,7 @@ def main() -> None:
     ap.add_argument("--notify-state", default="data/live_notify_state.json")
     ap.add_argument("--day-state", default="data/live_day_state.json")
     ap.add_argument("--last-close", default="data/last_close.json")
-    ap.add_argument("--minute-csv", default="data/QQQ_2Year_Final.csv")
+    ap.add_argument("--minute-csv", default="data/QQQ_minutes.csv")
     ap.add_argument("--timeout-sec", type=int, default=2400)
     ap.add_argument("--poll-sec", type=int, default=10)
     args = ap.parse_args()

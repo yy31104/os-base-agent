@@ -127,7 +127,7 @@ def main() -> int:
     ensure_ca_bundle()
 
     ap = argparse.ArgumentParser()
-    ap.add_argument("--csv", default="data/QQQ_2Year_Final.csv")
+    ap.add_argument("--csv", default="data/QQQ_minutes.csv")
     ap.add_argument("--symbol", default="QQQ")
     ap.add_argument("--period", default="8d")
     ap.add_argument("--backup", action="store_true")
