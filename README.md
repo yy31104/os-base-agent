@@ -1,8 +1,6 @@
 # QQQ paper trading agent
 
-This Python project applies morning risk and closing buyback rules to QQQ minute bars. It keeps a paper account between scheduled runs and exports daily backtest results to Excel.
-
-Personal research project. Built with AI assistance.
+This Python research project replays QQQ minute bars using a simulated account. It carries the portfolio between scheduled runs and exports daily results to Excel.
 
 An offline paper-account example, using invented prices and $1,000 starting cash:
 
